@@ -1,0 +1,29 @@
+.logo {
+width: 180px;
+height: auto;
+}
+
+.header {
+
+background-color: #262b30;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+ body  { 
+
+background-color: #111315;
+margin: 0;
+padding: 0;
+color: aliceblue
+}
+
+nav {
+
+display: flex;
+gap: 25px;
+color: antiquewhite;
+}
+
