@@ -1,3 +1,8 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
 .logo {
 width: 180px;
 height: auto;
@@ -5,7 +10,7 @@ height: auto;
 
 .header {
 
-background-color: #262b30;
+background-color: #111315;
 width: 100%;
 display: flex;
 align-items: center;
@@ -17,7 +22,7 @@ justify-content: space-between;
 background-color: #111315;
 margin: 0;
 padding: 0;
-color: aliceblue
+color: #f4f5f2
 }
 
 nav {
@@ -26,4 +31,74 @@ display: flex;
 gap: 25px;
 color: antiquewhite;
 }
+
+a:hover {
+color: #b7f000;
+
+}
+
+a {
+color: #f4f5f2;
+text-decoration: none;
+font-family: "Inter", sans-serif;
+margin: 15px;
+}
+
+.card-body {
+
+background-color: #202428;
+padding: 2rem 2rem;
+
+}
+
+.card-title {
+
+color: #ffffff;
+
+}
+
+
+.card-text {
+
+color: #c7c9ca;
+
+
+}
+
+.btn-primary {
+    color: #111315;
+    border-color: #b7f000;
+    background-color: #b7f000;
+}  
+
+
+.btn-primary:hover {
+    color: #111315;
+    border-color: #8cb407;
+    background-color: #8cb407;;
+}  
+
+
+section {
+    display: flex;
+    width: auto;
+    
+}
+
+.card {
+
+border-color: #202428;
+border-radius: 17px;
+align-items: center;
+margin: 0 auto;
+margin-top: 40px;
+}
+
+
+.cardur {
+
+background-color: #202428;
+
+}
+
 
