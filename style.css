@@ -89,7 +89,7 @@ section {
 border-color: #202428;
 align-items: center;
 margin: 0 auto;
-border-radius: 30px;
+border-radius: 0px;
 margin-top: 40px;
 }
 
@@ -108,5 +108,5 @@ color: #202428;
 align-items: center;
 margin: 0 auto;
 border-radius: 30px;
-margin-top: 40px;
+margin-top: 80px;
 }
