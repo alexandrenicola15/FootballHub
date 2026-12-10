@@ -2,6 +2,9 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,900&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
 .logo {
 width: 180px;
 height: auto;
@@ -80,31 +83,34 @@ color: #c7c9ca;
 .btn-primary:hover {
     color: #111315;
     border-color: #8cb407;
-    background-color: #8cb407;;
+    background-color: #8cb407;
 }  
 
 
 section {
     display: flex;
     width: auto;
-    
+
 }
 
-.card {
 
-border-color: #202428;
-border-radius: 17px;
-align-items: center;
-margin: 0 auto;
-margin-top: 60px;
+
+
+header {
+    border-bottom: 2px solid;
+    border-color: #8cb407;
 }
 
 
 .cardur {
 
-background-color: #202428;
-
+color: #202428;
+align-items: center;
+margin: 0 auto;
+border-radius: 30px;
+margin-top: 80px;
 }
+
 
 
 .banner {
@@ -268,4 +274,3 @@ margin: 20px;
     border-radius: 30px;
     padding: 10px 22px;
 }
-
