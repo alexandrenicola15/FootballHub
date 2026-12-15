@@ -20,6 +20,8 @@ justify-content: space-between;
 border-bottom: 1px solid #b7f000;
 }
 
+
+
  body  { 
 
 background-color: #111315;
@@ -223,22 +225,8 @@ margin-top: 80px;
     padding: 10px 22px;
 }
 
-/* BOTÃO DA LUPA */
 
-.btn-pesquisa {
-    color: white;
-    background-color: #202428;
-    border: 1px solid #383D42;
-    border-radius: 10px;
-    width: 48px;
-    height: 44px;
-    font-size: 20px;
-}
 
-.btn-pesquisa:hover {
-    color: #B7F000;
-    border-color: #B7F000;
-}
 
 /* CAMPO DE PESQUISA */
 
@@ -268,12 +256,15 @@ margin: 20px;
 
 }
 
-.navbar-futzonej .nav-link.ativo {
-    background-color: #111315;
-    color: #ffffff8c;
+.nav-link.ativo {
+ 
+     background-color: #B7F000;
+    color: #111315;
     border-radius: 30px;
     padding: 10px 22px;
+
 }
+
 
 
 
@@ -427,7 +418,7 @@ margin: 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex: 1;
+   
     gap: 15px;
 }
 
@@ -454,6 +445,7 @@ margin: 20px;
     width: 3px;
     height: 65px;
     background: #A6FF00;
+    
 }
 
 @media (max-width: 768px) {
@@ -588,11 +580,88 @@ margin: 20px;
 
 }
 
+.navbar-dark .navbar-nav .nav-link {
+
+    color: #ffffff;
+
+}
+
+.filtros-jogadores {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.filtros-jogadores button {
+    background-color: #202428;
+    color: #c7c9ca;
+    border: 1px solid #383d40;
+    border-radius: 25px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.filtros-jogadores button:hover,
+.filtros-jogadores button.ativo {
+    background-color: #b7f000;
+    color: #111315;
+    border-color: #b7f000;
+}
+
+
+h1 {
+color: #f4f5f2;
+    font-size: 26px;
+    font-weight: 800;
+    border-left: 6px solid #b7f000;
+    padding-left: 12px;
+    margin-top: 50px;
+    margin-left: 93px;
+}
+
+p{
+    margin-left: 110px;
+    height: 83px;
+}
+
+.h2, h2 {
+
+ font-size: 26px;
+    font-weight: 800;
+    
+
+}
 
 
 
+.pesquisa-jogadores {
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
 
+.pesquisa-jogadores input {
+    width: 100%;
+    background-color: #202428;
+    border: 1px solid #383d40;
+    border-radius: 8px;
+    padding: 14px 18px;
+    color: #f4f5f2;
+    outline: none;
+}
 
+.pesquisa-jogadores input:focus {
+    border-color: #b7f000;
+    box-shadow: 0 0 5px #b7f00050;
+}
+
+.pesquisa-jogadores input::placeholder {
+    color: #85898c;
+}
 
 
 .lista-jogadores {
@@ -678,7 +747,6 @@ margin: 20px;
 
 
 
-
 /* Garante que o cabeçalho e os cards fiquem empilhados verticalmente */
 .jogadores {
     display: flex;
@@ -696,4 +764,105 @@ margin: 20px;
 
 .secao-header h2 {
     margin: 0;
+}
+
+
+
+
+
+.campeonatos-layout {
+    display: flex;
+    gap: 30px;
+    padding: 40px 4%;
+    background-color: #111315;
+    min-height: 80vh;
+}
+
+/* SIDEBAR */
+
+.sidebar-ligas {
+    width: 230px;
+    min-width: 230px;
+    background-color: #202428;
+    padding: 25px 15px;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+.sidebar-ligas h3 {
+    color: #f4f5f2;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.liga-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 8px;
+    text-align: left;
+    background: transparent;
+    color: #c7c9ca;
+    border: none;
+    border-radius: 7px;
+}
+
+.liga-btn:hover,
+.liga-btn.ativa {
+    background-color: #b7f000;
+    color: #111315;
+    font-weight: bold;
+}
+
+/* CONTEÚDO */
+
+.conteudo-liga {
+    flex: 1;
+    min-width: 0;
+}
+
+.conteudo-liga h1 {
+    color: #f4f5f2;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.tabela-container,
+.proximos-jogos {
+    background-color: #202428;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.tabela-container h2,
+.proximos-jogos h2 {
+    color: #f4f5f2;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.tabela-liga {
+    color: #f4f5f2;
+    margin-bottom: 0;
+}
+
+.tabela-liga th {
+    color: #b7f000;
+}
+
+.tabela-liga td {
+    color: #c7c9ca;
+}
+
+
+@media (max-width: 768px) {
+    .campeonatos-layout {
+        flex-direction: column;
+    }
+
+    .sidebar-ligas {
+        width: 100%;
+        min-width: 0;
+    }
 }

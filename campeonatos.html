@@ -7,6 +7,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="img" href="copia.jpeg">
+     <link REL="WX8TfA9WTSbkQ6AyZsFmQMuPQBOUsIa1V0dCuuvzoERYfqEeYoUOKn7ivpmS">
 
     
 </head>
@@ -29,7 +30,7 @@
             <ul class="navbar-nav mx-auto align-items-lg-center">
 
                 <li class="nav-item">
-                    <a class="nav-link ativo" href="index.html">Início</a>
+                    <a class="nav-link" href="index.html">Início</a>
                 </li>
 
                 <li class="nav-item">
@@ -37,7 +38,7 @@
                 </li>
 
                 <li class="nav-item ativo">
-                    <a class="nav-link" href="campeonatos.html">Campeonatos</a>
+                    <a class="nav-link ativo" href="campeonatos.html">Campeonatos</a>
                 </li>
 
           
@@ -52,30 +53,92 @@
     </div>
 </nav>
 
- <div class="pesquisa">
-                <button class="btn btn-pesquisa"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#campoPesquisa">
-
-                    <i class="bi bi-search"></i>
-
-                </button>
-
-                <div class="collapse campo-pesquisa" id="campoPesquisa">
-                    <form action="/buscar" method="get">
-                        <input type="search"
-                        name="q"
-                        class="form-control"
-                        placeholder="Pesquisar...">
-
-                    </form>
-                </div>
-        </div>
-
+ 
 </header>
 
 <main>
+
+<main class="container-fluid campeonatos-layout">
+
+
+    <aside class="sidebar-ligas">
+
+        <h3>COMPETIÇÕES</h3>
+
+        <button class="liga-btn ativa" data-liga="brasileirao">
+            Brasileirão
+        </button>
+
+        <button class="liga-btn" data-liga="premier">
+            Premier League
+        </button>
+
+        <button class="liga-btn" data-liga="laliga">
+            La Liga
+        </button>
+
+        <button class="liga-btn" data-liga="champions">
+            Champions League
+        </button>
+
+    </aside>
+
+
+    <!-- CONTEÚDO DA LIGA -->
+    <section class="conteudo-liga">
+
+        <h1 id="nome-liga">Brasileirão</h1>
+
+        <!-- CLASSIFICAÇÃO -->
+        <div class="tabela-container">
+
+            <h2>Classificação</h2>
+
+            <table class="table tabela-liga">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Clube</th>
+                        <th>PTS</th>
+                        <th>J</th>
+                        <th>V</th>
+                        <th>E</th>
+                        <th>D</th>
+                    </tr>
+                </thead>
+
+                <tbody id="classificacao">
+                    <tr>
+                        <td>1</td>
+                        <td>Cruzeiro</td>
+                        <td>70</td>
+                        <td>30</td>
+                        <td>21</td>
+                        <td>7</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+
+        <!-- PRÓXIMOS JOGOS -->
+        <div class="proximos-jogos">
+
+            <h2>Próximos jogos</h2>
+
+            <div id="lista-jogos">
+                <p>Cruzeiro x Flamengo</p>
+                <p>Palmeiras x Santos</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
 
 
 <footer class="footer">
@@ -119,5 +182,5 @@
 
 
   </body>
-
+<script src="script.js"></script>
 </html>
