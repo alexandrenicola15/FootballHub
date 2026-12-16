@@ -1,147 +1,173 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FutZone.</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="img" href="copia.jpeg">
-     <link REL="WX8TfA9WTSbkQ6AyZsFmQMuPQBOUsIa1V0dCuuvzoERYfqEeYoUOKn7ivpmS">
 
-    
+    <title>FutZone | Campeonatos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/png" href="WhatsApp Image 2026-12-16 at 13.42.33.jpeg">
 </head>
 
 <body>
 
-<header class="header">
+   
+    <header class="header">
 
-<a href="#" class="logo">
-  <span class="fut">FUT</span><span 
-  class="zone">ZONE.</span>
- 
-</a>
+        <a href="index.html" class="logo">
+            <span class="fut">FUT</span><span class="zone">ZONE.</span>
+        </a>
 
-<nav class="navbar navbar-expand-lg navbar-dark navbar-futzone">
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-futzone">
+            <div class="collapse navbar-collapse show">
+                <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="jogadores.html">Jogadores</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link ativo" href="campeonatos.html">Campeonatos</a>
+                    </li>
+
+                </ul>
+            </div>
+        </nav>
+
+    </header>
+
 
     
-        <div class="collapse navbar-collapse" id="menuFutzone">
+    <main class="camp-container">
 
-            <ul class="navbar-nav mx-auto align-items-lg-center">
+        <section class="camp-intro">
+           
+            <h1>Campeonatos<span>.</span></h1>
+        
+        </section>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html">Início</a>
-                </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="jogadores.html">Jogadores</a>
-                </li>
-
-                <li class="nav-item ativo">
-                    <a class="nav-link ativo" href="campeonatos.html">Campeonatos</a>
-                </li>
+        <div class="row g-4">
 
           
+            <aside class="col-12 col-lg-3">
 
-            </ul>
+                <div class="camp-sidebar">
+
+                    <h2>
+                        <i class="fa-solid fa-trophy"></i>
+                        Competições
+                    </h2>
+
+                    <div id="listaCampeonatos">
+                     
+
+                </div>
+
+            </aside>
+
 
             
-           
-            
+            <section class="col-12 col-lg-9">
 
-        </div>
-    </div>
-</nav>
+                
+                <div class="camp-header">
 
- 
-</header>
+                    <div>
+                        <span class="camp-tag">COMPETIÇÃO SELECIONADA</span>
+                        <h2 id="nomeCampeonato">Selecione um campeonato</h2>
+                        <p id="descricaoCampeonato">
+                            Escolha uma competição para visualizar os dados.
+                        </p>
+                    </div>
 
-<main>
+                    <img id="escudoCampeonato" src="" alt="" hidden>
 
-<main class="container-fluid campeonatos-layout">
-
-
-    <aside class="sidebar-ligas">
-
-        <h3>COMPETIÇÕES</h3>
-
-        <button class="liga-btn ativa" data-liga="brasileirao">
-            Brasileirão
-        </button>
-
-        <button class="liga-btn" data-liga="premier">
-            Premier League
-        </button>
-
-        <button class="liga-btn" data-liga="laliga">
-            La Liga
-        </button>
-
-        <button class="liga-btn" data-liga="champions">
-            Champions League
-        </button>
-
-    </aside>
+                </div>
 
 
-    <!-- CONTEÚDO DA LIGA -->
-    <section class="conteudo-liga">
+             
+                <div class="camp-card">
 
-        <h1 id="nome-liga">Brasileirão</h1>
+                    <div class="camp-card-title">
+                        <h3>
+                            <i class="fa-solid fa-ranking-star"></i>
+                            Classificação
+                        </h3>
+                        <span id="atualizacaoTabela">Temporada atual</span>
+                    </div>
 
-        <!-- CLASSIFICAÇÃO -->
-        <div class="tabela-container">
+                    <div class="table-responsive">
 
-            <h2>Classificação</h2>
+                        <table class="table camp-table">
 
-            <table class="table tabela-liga">
-                <thead>
-                    <tr>
-                        <th>#</th>
-                        <th>Clube</th>
-                        <th>PTS</th>
-                        <th>J</th>
-                        <th>V</th>
-                        <th>E</th>
-                        <th>D</th>
-                    </tr>
-                </thead>
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Clube</th>
+                                    <th>PTS</th>
+                                    <th>J</th>
+                                    <th>V</th>
+                                    <th>E</th>
+                                    <th>D</th>
+                                </tr>
+                            </thead>
 
-                <tbody id="classificacao">
-                    <tr>
-                        <td>1</td>
-                        <td>Cruzeiro</td>
-                        <td>70</td>
-                        <td>30</td>
-                        <td>21</td>
-                        <td>7</td>
-                        <td>2</td>
-                    </tr>
-                </tbody>
-            </table>
+                            <tbody id="tabelaClassificacao">
 
-        </div>
+                                <tr>
+                                    <td colspan="7" class="camp-loading">
+                                        Selecione um campeonato.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
 
 
-        <!-- PRÓXIMOS JOGOS -->
-        <div class="proximos-jogos">
+                <div class="camp-card">
 
-            <h2>Próximos jogos</h2>
+                    <div class="camp-card-title">
+                        <h3>
+                            <i class="fa-regular fa-calendar"></i>
+                            Próximos jogos
+                        </h3>
+                    </div>
 
-            <div id="lista-jogos">
-                <p>Cruzeiro x Flamengo</p>
-                <p>Palmeiras x Santos</p>
-            </div>
+                    <div id="proximosJogos">
+
+                        <p class="camp-loading">
+                            Selecione um campeonato.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
 
         </div>
 
-    </section>
-
-</main>
+    </main>
 
 
-
-<footer class="footer">
+   <footer class="footer">
 
     <div class="footer-top">
 
@@ -152,11 +178,11 @@
 
       
         <nav class="footer-nav">
-            <a href="index.html">Início</a>
+            <a href="#">Início</a>
             <span>|</span>
             <a href="jogadores.html">Jogadores</a>
             <span>|</span>
-            <a href="#">Campeonatos</a>
+            <a href="campeonatos.html">Campeonatos</a>
         
         </nav>
 
@@ -180,7 +206,7 @@
 </footer>
 
 
+    <script src="scriptcamp.js"></script>
 
-  </body>
-<script src="script.js"></script>
+</body>
 </html>

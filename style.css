@@ -228,8 +228,6 @@ margin-top: 80px;
 
 
 
-/* CAMPO DE PESQUISA */
-
 .pesquisa {
     margin: 0 right;
 }
@@ -278,7 +276,7 @@ margin: 20px;
     color: #f4f5f2;
 }
 
-/* Parte superior */
+
 .footer-top {
     display: flex;
     align-items: center;
@@ -287,7 +285,7 @@ margin: 20px;
     border-bottom: 1px solid #444;
 }
 
-/* Navegação */
+
 .footer-nav {
     display: flex;
     align-items: center;
@@ -309,7 +307,6 @@ margin: 20px;
     color: #777;
 }
 
-/* Redes sociais */
 .footer-social {
     display: flex;
     gap: 20px;
@@ -419,7 +416,7 @@ margin: 20px;
     align-items: center;
     justify-content: space-between;
    
-    gap: 15px;
+ gap: 83px;
 }
 
 .time {
@@ -624,10 +621,8 @@ color: #f4f5f2;
     margin-left: 93px;
 }
 
-p{
-    margin-left: 110px;
-    height: 83px;
-}
+
+
 
 .h2, h2 {
 
@@ -747,13 +742,13 @@ p{
 
 
 
-/* Garante que o cabeçalho e os cards fiquem empilhados verticalmente */
+
 .jogadores {
     display: flex;
     flex-direction: column;
 }
 
-/* Alinha o título na esquerda e o link "Ver todos" na direita */
+
 .secao-header {
     display: flex;
     justify-content: space-between;
@@ -770,99 +765,383 @@ p{
 
 
 
-.campeonatos-layout {
-    display: flex;
-    gap: 30px;
-    padding: 40px 4%;
-    background-color: #111315;
+
+
+.camp-container {
+    padding: 55px 5%;
     min-height: 80vh;
 }
 
-/* SIDEBAR */
-
-.sidebar-ligas {
-    width: 230px;
-    min-width: 230px;
-    background-color: #202428;
-    padding: 25px 15px;
-    border-radius: 12px;
-    height: fit-content;
+.camp-intro {
+    margin-bottom: -17px;
 }
 
-.sidebar-ligas h3 {
-    color: #f4f5f2;
-    font-size: 17px;
-    margin-bottom: 20px;
-}
-
-.liga-btn {
-    display: block;
-    width: 100%;
-    padding: 13px;
-    margin-bottom: 8px;
-    text-align: left;
-    background: transparent;
-    color: #c7c9ca;
-    border: none;
-    border-radius: 7px;
-}
-
-.liga-btn:hover,
-.liga-btn.ativa {
-    background-color: #b7f000;
-    color: #111315;
-    font-weight: bold;
-}
-
-/* CONTEÚDO */
-
-.conteudo-liga {
-    flex: 1;
-    min-width: 0;
-}
-
-.conteudo-liga h1 {
-    color: #f4f5f2;
+.camp-tag {
+    color: #b7f000;
+    font-size: 11px;
     font-weight: 800;
-    margin-bottom: 30px;
+    letter-spacing: 2px;
 }
 
-.tabela-container,
-.proximos-jogos {
-    background-color: #202428;
-    padding: 25px;
-    border-radius: 12px;
-    margin-bottom: 25px;
-}
-
-.tabela-container h2,
-.proximos-jogos h2 {
+.camp-intro h1 {
     color: #f4f5f2;
-    font-size: 21px;
-    margin-bottom: 20px;
+    font-size: clamp(32px, 5vw, 46px);
+    font-weight: 900;
+    margin: 96px;
 }
 
-.tabela-liga {
-    color: #f4f5f2;
-    margin-bottom: 0;
-}
-
-.tabela-liga th {
+.camp-intro h1 span {
     color: #b7f000;
 }
 
-.tabela-liga td {
+.camp-intro p {
+    color: #aeb3b5;
+}
+
+.camp-sidebar {
+    background: #202428;
+    border: 1px solid #30363a;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.camp-sidebar h2 {
+    color: #f4f5f2;
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.camp-sidebar h2 i {
+    color: #b7f000;
+    margin-right: 8px;
+}
+
+#listaCampeonatos {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.camp-btn {
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: #292f33;
     color: #c7c9ca;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.camp-btn:hover,
+.camp-btn.ativo {
+    background: #b7f000;
+    color: #111315;
+    border-color: #b7f000;
+}
+
+.camp-container .col-lg-9 {
+    display: grid;
+    grid-template-columns: 230px 1fr 1fr;
+    gap: 22px;
+    align-items: stretch;
+}
+
+.camp-header {
+    grid-column: 1 / 2;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    text-align: center;
+    gap: 16px;
+    background: #202428;
+    border: 1px solid #30363a;
+    border-radius: 10px;
+    padding: 25px;
+        height: 29%;
+    margin-bottom: 0;
+}
+
+.camp-header h2 {
+    color: #f4f5f2;
+    font-size: 25px;
+    font-weight: 900;
+    margin: 9px 0;
+}
+
+.camp-header p {
+    color: #aeb3b5;
+    margin: 0px;
+}
+
+.camp-header img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.camp-container .col-lg-9 > .camp-card:nth-of-type(2) {
+    grid-column: 2 / 3;
+}
+
+.camp-container .col-lg-9 > .camp-card:nth-of-type(3) {
+    grid-column: 3 / 4;
+}
+
+.camp-card {
+    background: #202428;
+    border: 1px solid #30363a;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 0;
+    height: max-content;
+    min-width: 0;
+}
+
+.camp-card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.camp-card-title h3 {
+    color: #f4f5f2;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.camp-card-title h3 i {
+    color: #b7f000;
+    margin-right: 8px;
+}
+
+.camp-card-title > span {
+    color: #92999c;
+    font-size: 12px;
+}
+
+.camp-table {
+    color: #c7c9ca;
+    margin-bottom: 0;
+    white-space: nowrap;
+}
+
+.camp-table thead th {
+    color: #92999c;
+    font-size: 12px;
+    border-bottom: 1px solid #3a4145;
+    border-top: none;
+    padding: 13px 10px;
+}
+
+.camp-table tbody td {
+    color: #c7c9ca;
+    border-color: #343a40;
+    padding: 13px 10px;
+    vertical-align: middle;
+}
+
+.camp-table tbody tr:hover {
+    background: #292f33;
+}
+
+.camp-time {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f4f5f2;
+    font-weight: 600;
+}
+
+.camp-time img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.camp-pontos {
+    color: #b7f000 !important;
+    font-weight: 900;
+}
+
+.camp-jogo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 5px;
+    border-bottom: 1px solid #343a40;
+}
+
+.camp-jogo:last-child {
+    border-bottom: none;
+}
+
+.camp-data {
+    display: flex;
+    flex-direction: column;
+    min-width: 65px;
+}
+
+.camp-data strong {
+    color: #f4f5f2;
+    font-size: 14px;
+}
+
+.camp-data span {
+    color: #92999c;
+    font-size: 12px;
+}
+
+.camp-equipes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.camp-equipe {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #f4f5f2;
+    font-size: 13px;
+    font-weight: 600;
+    min-width: 0;
+}
+
+.camp-equipe img {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+}
+
+.camp-vs {
+    color: #b7f000;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.camp-status {
+    color: #b7f000;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.camp-loading {
+    color: #92999c !important;
+    text-align: center;
+    padding: 25px !important;
+}
+
+@media (max-width: 1199px) {
+    .camp-container .col-lg-9 {
+        grid-template-columns: 1fr;
+    }
+
+    .camp-header,
+    .camp-container .col-lg-9 > .camp-card:nth-of-type(2),
+    .camp-container .col-lg-9 > .camp-card:nth-of-type(3) {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .camp-container {
+        padding: 35px 4%;
+    }
+
+    .camp-header {
+        padding: 20px;
+    }
+
+    .camp-header h2 {
+        font-size: 21px;
+    }
+
+    .camp-card {
+        padding: 15px;
+    }
+
+    .camp-jogo {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .camp-equipes {
+        justify-content: flex-end;
+    }
+
+    .camp-status {
+        width: 100%;
+        text-align: right;
+    }
+
+    .camp-equipe {
+        font-size: 11px;
+        gap: 5px;
+    }
+
+    .camp-equipe img {
+        width: 22px;
+        height: 22px;
+    }
 }
 
 
-@media (max-width: 768px) {
-    .campeonatos-layout {
-        flex-direction: column;
-    }
 
-    .sidebar-ligas {
-        width: 100%;
-        min-width: 0;
-    }
+.camp-equipes {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.camp-equipe {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #f4f5f2;
+    font-size: 13px;
+    font-weight: 600;
+    min-width: 0;
+}
+
+/* Alinha o time da casa à direita (encostado no placar) */
+.camp-equipe:first-child {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+/* Alinha o time visitante à esquerda (encostado no placar) */
+.camp-equipe:last-child {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.camp-equipe img {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.camp-vs {
+    color: #b7f000;
+    font-size: 12px;
+    font-weight: 900;
+    white-space: nowrap;
+    text-align: center;
+    min-width: 42px;
 }
